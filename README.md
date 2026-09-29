@@ -22,7 +22,7 @@
 
 <div>
     <h4 align="center">
-        • <a href="https://arxiv.org/abs/2602.17799" target='_blank'>[arXiv]</a> •
+        <a href="https://arxiv.org/abs/2602.17799" target='_blank'>[arXiv]</a>   <a href="https://openaccess.thecvf.com/content/CVPR2026W/EarthVision/html/Sosa_Enabling_Training-Free_Text-Based_Remote_Sensing_Segmentation_CVPRW_2026_paper.html" target='_blank'>[cvpr proceedings] </a>
     </h4>
 </div>
 
